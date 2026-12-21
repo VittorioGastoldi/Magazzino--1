@@ -5,3 +5,5 @@
 .role-admin,.role-operator{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:750;letter-spacing:.3px}
 .role-admin{background:#fee2e2;color:#991b1b;border:1px solid #fecaca}
 .role-operator{background:#e0f2fe;color:#075985;border:1px solid #bae6fd}
+
+.pallet-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:18px;padding:12px;border:1px solid #e2e8ef;border-radius:10px;background:#f8fafc}.pallet-state{font-weight:750;font-size:12px;margin-right:auto}.pallet-state.present{color:#17623b}.pallet-state.out{color:#9b1c1c}.pallet-state.empty{color:#64748b}.slot.pallet-out{border-color:#e8b3b3;background:#fff1f1;color:#9b1c1c}.slot.pallet-out small{color:#9b1c1c}
